@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paraná Pádel Center | Canchas indoor en Paraná, Entre Ríos</title>
+<meta name="description" content="Cuatro canchas indoor full panorámicas, clases para todos los niveles, bar, cantina y patio cervecero en Paraná, Entre Ríos. Reservá tu turno online.">
+<meta name="theme-color" content="#05080d">
+<meta property="og:title" content="Paraná Pádel Center">
+<meta property="og:description" content="Cuatro canchas indoor full panorámicas. Vení, jugá, quedate.">
+<meta property="og:image" content="assets/img/compartir.jpg">
+<link rel="icon" type="image/png" href="assets/img/icono.png">
+<link rel="preload" href="assets/fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/fachada.webp" as="image">
+<link rel="stylesheet" href="assets/styles.css">
+<script>
+// la cortina se levanta desde main.js; si algo falla, se levanta sola a los 7 segundos
+document.documentElement.classList.add('js', 'cargando');
+setTimeout(() => document.documentElement.classList.remove('cargando'), 7000);
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="flecha" viewBox="0 0 24 24"><path d="M5 19 19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</svg>
+
+<div class="cortina" aria-hidden="true">
+  <div class="cortina__logo">
+    <svg viewBox="0 0 1188 648">
+      <defs><clipPath id="forma"><path d="M512 219C407 219 322 304 322 414C322 470 345 520 380 572L512 760L644 572C679 520 702 470 702 414C702 304 617 219 512 219Z"/></clipPath></defs>
+      <g transform="matrix(1.0658 0 0 1.0702 -333.2 -222.4)">
+        <path class="cortina__borde" pathLength="1" d="M512 760L380 572C345 520 322 470 322 414C322 304 407 219 512 219C617 219 702 304 702 414C702 470 679 520 644 572Z"/>
+        <g clip-path="url(#forma)"><path class="cortina__relleno" d="M-100 230Q0 190 100 230T300 230T500 230T700 230T900 230T1100 230V900H-100Z"/></g>
+        <path class="cortina__costura" pathLength="1" d="M388 260C420 290 425 335 405 370C385 405 361 420 361 465C361 535 430 587 512 587C594 587 663 535 663 465C663 420 639 405 619 370C599 335 604 290 636 260"/>
+        <path class="cortina__rio" pathLength="1" d="M386 787C412 776 430 782 445 793S478 802 494 787 528 778 545 793 582 802 596 787 628 778 642 787"/>
+      </g>
+    </svg>
+    <img class="cortina__pin" src="assets/img/logo.webp" alt="">
+    <span class="cortina__linea"><img src="assets/img/logo.webp" alt=""></span>
+    <span class="cortina__linea"><img src="assets/img/logo.webp" alt=""></span>
+    <span class="cortina__linea"><img src="assets/img/logo.webp" alt=""></span>
+  </div>
+  <svg class="cortina__onda" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 0H1440V46C1290 104 1130 104 960 62S640 18 470 62 150 112 0 70Z"/></svg>
+</div>
+
+<!-- Aviso del club: se prende o se apaga en main.js (AVISO) -->
+<p class="aviso" hidden></p>
+
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="Paraná Pádel Center, inicio">
+    <img src="assets/img/logo.webp" width="1188" height="648" alt="">
+  </a>
+  <nav id="menu" class="menu" aria-label="Principal">
+    <a href="#canchas">Canchas</a><a href="#turnos">Turnos</a><a href="#clases">Clases</a><a href="#bar">Bar y patio</a><a href="#llegar">Cómo llegar</a>
+  </nav>
+  <a class="boton boton--chico" href="#turnos">Reservar</a>
+  <button class="hamburguesa" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i></button>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <div class="portada__fachada"><img src="assets/img/fachada.webp" width="1080" height="1738" alt="Fachada del club con el cartel de Paraná Pádel Center" fetchpriority="high"></div>
+  <div class="portada__texto">
+    <h1><span><i>Vení a jugar.</i></span> <span><i>Quedate un rato más.</i></span></h1>
+    <p>Cuatro canchas indoor full panorámicas, clases, bar y patio cervecero en Paraná.</p>
+  </div>
+</section>
+
+<div class="cinta" aria-hidden="true"><div class="cinta__tira">
+  <span>Canchas full panorámicas</span><img src="assets/img/pin.webp" alt=""><span>Clases todos los niveles</span><img src="assets/img/pin.webp" alt=""><span>Bar y cantina</span><img src="assets/img/pin.webp" alt=""><span>Patio cervecero</span><img src="assets/img/pin.webp" alt=""><span>Parking privado</span><img src="assets/img/pin.webp" alt="">
+</div></div>
+
+<section class="canchas" id="canchas">
+  <div class="visor">
+    <img class="activa" src="assets/img/cancha-arriba.webp" width="1800" height="1350" alt="Render de una cancha azul vista desde arriba, con paredes de vidrio y bancos al fondo" loading="lazy">
+    <img src="assets/img/cancha-pasillo.webp" width="1800" height="1350" alt="Render de las canchas en fila vistas desde el pasillo lateral" loading="lazy">
+    <img src="assets/img/cancha-mostrador.webp" width="1800" height="1023" alt="Render de la recepción con mesas y las canchas detrás" loading="lazy">
+    <h2 class="visor__titulo"><span>Vidrio</span> <span>de</span> <span>punta</span> <span>a punta</span></h2>
+    <div class="visor__pie">
+      <p class="visor__texto" aria-live="polite">Sin postes en el medio del vidrio: la pelota se ve siempre, y el partido también.</p>
+      <div class="vidrio minis" role="group" aria-label="Elegí desde dónde mirar">
+        <button aria-pressed="true"><img src="assets/img/cancha-arriba.webp" alt="" loading="lazy"><span>Desde arriba</span></button>
+        <button aria-pressed="false"><img src="assets/img/cancha-pasillo.webp" alt="" loading="lazy"><span>El pasillo</span></button>
+        <button aria-pressed="false"><img src="assets/img/cancha-mostrador.webp" alt="" loading="lazy"><span>La recepción</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plano">
+  <div class="plano__texto">
+    <h2>Las cuatro, una al lado de la otra</h2>
+    <p>Todas bajo el mismo techo. Tocá cada parte para ubicarte antes de llegar.</p>
+    <ul>
+      <li><button data-zona="canchas" aria-pressed="true">Canchas <small>4 iguales, césped azul</small></button></li>
+      <li><button data-zona="pasillo" aria-pressed="false">Pasillo <small>bancos para mirar o esperar</small></button></li>
+      <li><button data-zona="recepcion" aria-pressed="false">Recepción <small>mostrador y mesas</small></button></li>
+    </ul>
+    <p class="nota">Esquema ilustrativo, hecho a partir de los renders del complejo.</p>
+  </div>
+  <div class="maqueta" data-zona="canchas" aria-hidden="true"><div class="maqueta__piso">
+    <div class="mini-cancha"><u></u><u></u><u></u><u></u><s></s><b>4</b></div>
+    <div class="mini-cancha"><u></u><u></u><u></u><u></u><s></s><b>3</b></div>
+    <div class="mini-cancha"><u></u><u></u><u></u><u></u><s></s><b>2</b></div>
+    <div class="mini-cancha"><u></u><u></u><u></u><u></u><s></s><b>1</b></div>
+    <div class="zona-pasillo"><i></i><i></i><i></i><i></i></div>
+    <div class="zona-recepcion"><i></i><i></i><i></i><em></em></div>
+  </div></div>
+</section>
+
+<section class="remate" aria-label="Remate">
+  <div class="remate__escena">
+    <img class="remate__foto" src="assets/img/jugador-1-hd.webp" width="1300" height="1733" alt="Jugador en el aire, a punto de rematar, con público detrás del vidrio" loading="lazy">
+    <p class="remate__frase"><span>La que</span> <span>queda alta</span> <span>no se perdona.</span></p>
+    <img class="remate__pelota" src="assets/img/pelota.webp" width="640" height="640" alt="" loading="lazy">
+    <div class="remate__lima"></div>
+  </div>
+</section>
+
+<section class="turnos" id="turnos">
+  <div class="turnos__cabeza">
+    <h2>Armá tu turno</h2>
+    <p>Los turnos se sacan online por PlayWith. Elegí acá cuándo querés jugar y seguí por donde te quede más cómodo.</p>
+  </div>
+  <form class="tablero" onsubmit="return false">
+    <fieldset class="modo"><legend>¿Una vez o todas las semanas?</legend>
+      <label><input type="radio" name="modo" value="unico" checked><span>Por única vez</span></label>
+      <label><input type="radio" name="modo" value="fijo"><span>Turno fijo</span></label>
+    </fieldset>
+    <fieldset class="dias"><legend>¿Qué día?</legend><div class="dias__lista"></div></fieldset>
+    <fieldset class="franja"><legend>¿En qué momento?</legend>
+      <label><input type="radio" name="franja" value="a la mañana"><span>Mañana <small>8 a 12</small></span></label>
+      <label><input type="radio" name="franja" value="a la tarde"><span>Tarde <small>12 a 19</small></span></label>
+      <label><input type="radio" name="franja" value="a la noche" checked><span>Noche <small>19 a 1</small></span></label>
+    </fieldset>
+    <div class="resumen">
+      <p class="resumen__frase" aria-live="polite">Reservá tu cancha.</p>
+      <div class="resumen__botones">
+        <a class="boton" href="https://manager.playwith.com.ar/e38ad4e6-b19d-474a-959d-a47a53d9fe6e/schedule" target="_blank" rel="noopener">Ver horarios en PlayWith <svg><use href="#flecha"/></svg></a>
+        <a class="boton boton--borde" id="wsp-turno" href="https://wa.me/5493434646816" target="_blank" rel="noopener">Pedirlo por WhatsApp</a>
+      </div>
+      <p class="nota">La disponibilidad y la confirmación están en PlayWith. Ahí elegís de nuevo el día y ves las horas libres.</p>
+    </div>
+  </form>
+</section>
+
+<section class="clases" id="clases">
+  <figure class="clases__grande"><img src="assets/img/jugador-7.webp" width="900" height="1282" alt="Jugador de remera azul preparando el revés" loading="lazy"></figure>
+  <div class="clases__texto">
+    <h2>Clases para adultos, del primer globo a la víbora</h2>
+    <ul class="niveles"><li>Principiante</li><li>Intermedio</li><li>Avanzado</li></ul>
+    <div class="vidrio clases__datos">
+      <p><strong>Lunes a viernes, de 8 a 16.</strong> Elegís tu horario dentro de esa franja.</p>
+      <a class="enlace" href="https://wa.me/5493434706957?text=Hola%21%20Quiero%20info%20sobre%20las%20clases%20de%20p%C3%A1del." target="_blank" rel="noopener">Consultar por clases <svg><use href="#flecha"/></svg></a>
+    </div>
+  </div>
+  <div class="clases__fotos">
+    <figure class="clases__chica"><img src="assets/img/jugador-5.webp" width="900" height="1337" alt="Jugadora armando un remate mientras la miran desde el banco" loading="lazy"></figure>
+    <figure class="clases__espera"><img src="assets/img/jugador-4.webp" width="900" height="1223" alt="Jugadora esperando la pelota con la paleta en las manos" loading="lazy"></figure>
+    <img class="clases__pelota" src="assets/img/pelota.webp" width="640" height="640" alt="" loading="lazy">
+  </div>
+</section>
+
+<section class="peloteo">
+  <div class="peloteo__texto">
+    <h2>¿Falta el cuarto?</h2>
+    <p>Mientras llega, pegale a la pelota y que no toque el piso.</p>
+  </div>
+  <p class="peloteo__marcador"><output>0</output><small>Tu récord: <b>0</b></small></p>
+  <button class="peloteo__pelota" aria-label="Pegarle a la pelota"><img src="assets/img/pelota.webp" width="640" height="640" alt="" draggable="false"></button>
+  <i class="peloteo__sombra"></i>
+</section>
+
+<section class="bar" id="bar">
+  <h2>Se gana, se pierde, <em>se brinda.</em></h2>
+  <ul class="bar__fotos">
+    <li><img src="assets/img/bar-cantina.webp" width="1100" height="1467" alt="Barra del club con heladeras y accesorios, y una silla roja con el logo en primer plano" loading="lazy">
+      <div class="vidrio"><h3>Bar y cantina</h3><p>Para comer algo antes, después o en lugar de jugar.</p></div></li>
+    <li class="arriba"><img src="assets/img/patio-cervecero.webp" width="1100" height="1467" alt="Botella de cerveza con el logo del club y un vaso servido, con las canchas de fondo" loading="lazy">
+      <div class="vidrio"><h3>Patio cervecero</h3><p>Donde se discute si esa pelota fue buena.</p></div></li>
+    <li class="ancha"><img src="assets/img/parking.webp" width="1600" height="1200" alt="Estacionamiento del club al atardecer, con el cartel encendido" loading="lazy">
+      <div class="vidrio"><h3>Parking privado</h3><p>Lugar propio para dejar el auto.</p></div></li>
+  </ul>
+</section>
+</main>
+
+<footer class="pie" id="llegar">
+  <div class="pie__datos">
+    <div><h2>Cómo llegar</h2>
+      <p>Gdor. Dr. Héctor D. Maya S/N, Paraná, Entre Ríos. Cerca del Rowing Club Yarará.</p>
+      <a class="enlace" href="https://www.google.com/maps?cid=9766902173555447751" target="_blank" rel="noopener">Abrir en Google Maps <svg><use href="#flecha"/></svg></a></div>
+    <div><h3>Horarios</h3><p>Lunes a sábado<br>8:00 a 1:00</p></div>
+    <div><h3>Hablemos</h3><p><a href="https://wa.me/5493434646816" target="_blank" rel="noopener">Turnos: 343 464-6816</a><br><a href="https://wa.me/5493434706957" target="_blank" rel="noopener">Clases: 343 470-6957</a><br><a href="https://www.instagram.com/paranapadelcenter/" target="_blank" rel="noopener">@paranapadelcenter</a></p></div>
+  </div>
+  <iframe class="pie__mapa" title="Mapa de Paraná Pádel Center" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3400!2d-60.4547339!3d-31.7388135!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b44f0070a3eed5%3A0x878b01c792c357c7!2sParan%C3%A1%20P%C3%A1del%20Center!5e0!3m2!1ses-419!2sar"></iframe>
+  <div class="pie__cierre"><img src="assets/img/logo.webp" width="1188" height="648" alt="Paraná Pádel Center" loading="lazy"></div>
+</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>
